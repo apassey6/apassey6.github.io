@@ -1,6 +1,6 @@
 ---
 layout: cv
-title: Adam Passey's's CV
+title: Adam Passey's Resume
 ---
 # Adam Passey
 Accountant, Aspiring CPA
